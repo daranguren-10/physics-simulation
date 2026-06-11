@@ -46,5 +46,5 @@ def plot(t, theta, length, angle):
 
 
 if __name__ == "__main__":
-    t, theta = simulate(length=1.0, angle=30.0, duration=10.0)
-    plot(t, theta, length=1.0, angle=30.0)
+    t, theta = simulate(length=4.75, angle=80.0, duration=120.0)
+    plot(t, theta, length=4.75, angle=80.0)
