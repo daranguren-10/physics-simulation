@@ -1,6 +1,6 @@
 # Physics Simulation
 
-![CI](https://github.com/TuUsuario/physics-simulation/actions/workflows/ci.yml/badge.svg)
+![CI](https://github.com/daranguren-10/physics-simulation/actions/workflows/ci.yml/badge.svg)
 
 Numerical simulations of physical systems in Python, with automated testing via GitHub Actions.
 
